@@ -1,0 +1,10 @@
+{
+  "name": "professional-codex-setup",
+  "version": "0.1.0",
+  "description": "Safe cross-platform setup workflow for professional Codex workspaces.",
+  "skills": [
+    {
+      "path": "skills/professional-codex-setup"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Professional Codex Setup"
+  short_description: "审计、配置、验证并复盘专业 Codex 工作台"
+  default_prompt: "请从零审计我的 Codex 环境，并按六层方法生成、备份、应用和验证专业化配置。"
